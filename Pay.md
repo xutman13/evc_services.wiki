@@ -117,6 +117,6 @@
     "Request_id": "68a8239d-a885-4de1-964a-bc348a738e2a",
     "Parameters": {},
     "Error": 1,
-    "ErrorMessage": "Ошибка формата JSON. Не указаны поля:\nid,id_refund,amount,payamount,code,periodStart,periodEnd,docNumber,docDate"
+    "ErrorMessage": "Ошибка формата JSON. Не указаны поля: id,id_refund,amount,payamount,code,periodStart,periodEnd,docNumber,docDate"
 }
 ```
